@@ -1,0 +1,21 @@
+Contract: BinarySearch[BinarySearch::search([I,int)].JML normal_behavior operation contract.0
+Proof Statistics:
+Nodes: 4,686
+Branches: 34
+Interactive steps: 0
+Symbolic execution steps: 80
+Automode time: 2554ms
+Avg. time per step: 0.545ms
+Rule applications
+Quantifier instantiations: 10
+One-step Simplifier apps: 298
+SMT solver apps: 0
+Dependency Contract apps: 0
+Operation Contract apps: 0
+Block/Loop Contract apps: 0
+Loop invariant apps: 1
+Merge Rule apps: 0
+Total rule apps: 5,866
+Open goals: 0
+Proof closed and saved.
+Replay OK. Open goals: 0
